@@ -6,6 +6,10 @@ Releases are tagged `vX.Y.Z`; each one publishes the images `ghcr.io/tronyx/care
 
 ## Unreleased
 
+### Changed
+
+- The VictoriaMetrics subchart is updated from 0.50.0 to 0.53.0, with VictoriaMetrics v1.158.0. The Grafana subchart is updated from 14.4.0 to 14.7.1, with Grafana 13.3.2, and the Grafana image renderer to v5.12.12. Grafana's liveness probe now calls `/healthz` instead of `/api/health`, so a problem with Grafana's database no longer restarts it. An upgrade keeps the Grafana password, and only restarts VictoriaMetrics and Grafana.
+
 ### Project
 
 - The weekly scan also runs govulncheck on the newest release, and fails when Caretta's code can reach a known Go vulnerability. Trivy rated the vulnerability fixed in v0.2.3 as unknown, because it had no CVSS score yet, so its scan passed. govulncheck would have caught it.

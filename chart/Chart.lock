@@ -1,9 +1,9 @@
 dependencies:
 - name: victoria-metrics-single
   repository: https://victoriametrics.github.io/helm-charts
-  version: 0.50.0
+  version: 0.53.0
 - name: grafana
   repository: https://grafana-community.github.io/helm-charts
-  version: 14.4.0
-digest: sha256:5203e09fb4bc9a49157e67d61ad7bf65a4b3ad1e3e6cffcd029188486cd0e2a0
-generated: "2026-11-06T11:00:05.570286-05:00"
+  version: 14.7.1
+digest: sha256:5fdc341890736a5c8970f38c6142bd27f79d284b19081c60136db14bf76b4ed8
+generated: "2026-12-07T11:04:10.573811-05:00"
