@@ -8,6 +8,7 @@ Releases are tagged `vX.Y.Z`; each one publishes the images `ghcr.io/tronyx/care
 
 ### Changed
 
+- The image uses Google's newest rebuild of the distroless base image, and the Kubernetes client libraries are updated from v0.37.2 to v0.37.3. Dependabot proposed both.
 - The VictoriaMetrics subchart is updated from 0.50.0 to 0.53.0, with VictoriaMetrics v1.158.0. The Grafana subchart is updated from 14.4.0 to 14.7.1, with Grafana 13.3.2, and the Grafana image renderer to v5.12.12. Grafana's liveness probe now calls `/healthz` instead of `/api/health`, so a problem with Grafana's database no longer restarts it. An upgrade keeps the Grafana password, and only restarts VictoriaMetrics and Grafana.
 
 ### Project
