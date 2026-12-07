@@ -1,6 +1,6 @@
-version: 0.2.3
+version: 0.2.4
 apiVersion: v2
-appVersion: v0.2.3
+appVersion: v0.2.4
 name: caretta
 description: A helm chart for Caretta service map.
 type: application

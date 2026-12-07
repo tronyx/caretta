@@ -6,6 +6,12 @@ Releases are tagged `vX.Y.Z`; each one publishes the images `ghcr.io/tronyx/care
 
 ## Unreleased
 
+Nothing yet.
+
+## [v0.2.4](https://github.com/tronyx/caretta/releases/tag/v0.2.4) · 2026-12-07
+
+Updates the base image, the Kubernetes libraries, VictoriaMetrics and Grafana. Caretta works as in v0.2.3, and an upgrade needs no extra steps.
+
 ### Changed
 
 - The image uses Google's newest rebuild of the distroless base image, and the Kubernetes client libraries are updated from v0.37.2 to v0.37.3. Dependabot proposed both.
