@@ -38,7 +38,7 @@ jobs:
         name: Test the chart
         run: |
           docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD/chart:/apps" \
-            helmunittest/helm-unittest:4.3.0-1.2.1@sha256:28ea86c3e0b07f501f0c2e9c08b9f41e240f4a4b571cb5106b36cf0f0607e989 .
+            helmunittest/helm-unittest:4.3.2-1.2.1@sha256:c8b8fa5b98e80bd1679a64aad4cf846ed90f6ef4548b55159fe139ec4208650e .
       -
         # The README, the changelog and everything in .github, with the settings in .markdownlint.json.
         # Pinned to a commit since a tag can be moved; Dependabot updates the commit and the version comment.
@@ -183,7 +183,7 @@ jobs:
     env:
       PUBLISH: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/develop' }}
       # Pinned to its digest; Dependabot doesn't update images run this way, so update it by hand
-      TRIVY: aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+      TRIVY: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
     steps:
       -
         name: Checkout

@@ -71,7 +71,7 @@ vimto uses KVM to make the VM fast. If your computer does not have KVM, set `VIM
 ### Chart tests
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD/chart:/apps" helmunittest/helm-unittest:4.3.0-1.2.1 .
+docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD/chart:/apps" helmunittest/helm-unittest:4.3.2-1.2.1 .
 ```
 
 The tests are in [chart/tests](../chart/tests). They use [helm-unittest](https://github.com/helm-unittest/helm-unittest).
