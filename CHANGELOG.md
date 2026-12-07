@@ -6,8 +6,20 @@ Releases are tagged `vX.Y.Z`; each one publishes the images `ghcr.io/tronyx/care
 
 ## Unreleased
 
+Nothing yet.
+
+## [v0.2.4](https://github.com/tronyx/caretta/releases/tag/v0.2.4) · 2026-12-07
+
+Updates the base image, the Kubernetes libraries, VictoriaMetrics and Grafana. Caretta works as in v0.2.3, and an upgrade needs no extra steps.
+
+### Changed
+
+- The image uses Google's newest rebuild of the distroless base image, and the Kubernetes client libraries are updated from v0.37.2 to v0.37.3. Dependabot proposed both.
+- The VictoriaMetrics subchart is updated from 0.50.0 to 0.53.0, with VictoriaMetrics v1.158.0. The Grafana subchart is updated from 14.4.0 to 14.7.1, with Grafana 13.3.2, and the Grafana image renderer to v5.12.12. Grafana's liveness probe now calls `/healthz` instead of `/api/health`, so a problem with Grafana's database no longer restarts it. An upgrade keeps the Grafana password, and only restarts VictoriaMetrics and Grafana.
+
 ### Project
 
+- CI uses Trivy 0.77.0, helm-unittest 4.3.2 and govulncheck v1.10.0. Dependabot updated markdownlint-cli2-action to v25.1.0 and cosign-installer to v4.1.4.
 - The weekly scan also runs govulncheck on the newest release, and fails when Caretta's code can reach a known Go vulnerability. Trivy rated the vulnerability fixed in v0.2.3 as unknown, because it had no CVSS score yet, so its scan passed. govulncheck would have caught it.
 - Dependabot version updates are now turned on as well. The change in v0.2.2 only turned on its alerts and security updates. Forks have version updates off by default, so none of the updates in `dependabot.yml` had run until now.
 - The workflows refer to each action from Docker and to `helm/kind-action` by the SHA of its commit, with its version in a comment. A version tag can move to other code, but a SHA cannot. The actions run the same versions as before, and Dependabot updates the SHA and the comment together.

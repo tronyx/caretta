@@ -24,7 +24,7 @@ jobs:
       security-events: write
     env:
       # The same pin as in pr.yaml; update by hand
-      TRIVY: aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+      TRIVY: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
     steps:
       - uses: actions/checkout@v7
         with:
@@ -104,4 +104,4 @@ jobs:
         if: steps.release.outputs.tag != ''
         run: |
           docker run --rm -w /src caretta:builder \
-            go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+            go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...

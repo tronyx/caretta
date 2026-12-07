@@ -103,7 +103,7 @@ victoria-metrics-single:
     image:
       registry: docker.io
       repository: victoriametrics/victoria-metrics
-      tag: v1.155.0
+      tag: v1.158.0
     resources:
       limits:
         cpu: 300m
@@ -166,7 +166,7 @@ grafana:
   image:
     registry: docker.io
     repository: grafana/grafana
-    tag: 13.3.0-distroless
+    tag: 13.3.2-distroless
   testFramework:
     image:
       registry: docker.io
@@ -185,7 +185,7 @@ grafana:
     image:
       registry: docker.io
       repository: grafana/grafana-image-renderer
-      tag: v5.12.10
+      tag: v5.12.12
   resources:
     limits:
       memory: 512Mi
