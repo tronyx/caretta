@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM --platform=$BUILDPLATFORM golang:1.27.4-trixie AS ebpf-builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5-trixie AS ebpf-builder
 RUN apt-get update \
  && apt-get install -y --no-install-recommends clang llvm \
  && rm -rf /var/lib/apt/lists/*
